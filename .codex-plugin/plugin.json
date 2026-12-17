@@ -1,0 +1,34 @@
+{
+  "name": "media-cut-workbench",
+  "description": "工作台（media-cut-workbench）：人和 agent 一起做自媒体短视频的本地工作台。这个 Skill 负责安装、初始化、引导建账号和装扩展库、升级。",
+  "version": "0.2.1",
+  "author": {
+    "name": "whoami1688"
+  },
+  "repository": "https://github.com/whoami1688/media-cut-workbench",
+  "license": "Apache-2.0",
+  "keywords": [
+    "short-video",
+    "video",
+    "hyperframes",
+    "agent-skills",
+    "workbench"
+  ],
+  "skills": [
+    "./skills/media-cut-workbench"
+  ],
+  "interface": {
+    "displayName": "工作台",
+    "shortDescription": "人和 agent 一起做自媒体短视频的本地工作台",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "帮我在这个文件夹里搭一个做短视频的工作台",
+      "升级工作台",
+      "给我的账号接入动效库和音效库"
+    ]
+  }
+}

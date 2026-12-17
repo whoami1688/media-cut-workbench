@@ -1,0 +1,20 @@
+{
+  "name": "media-cut-workbench",
+  "interface": {
+    "displayName": "工作台"
+  },
+  "plugins": [
+    {
+      "name": "media-cut-workbench",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

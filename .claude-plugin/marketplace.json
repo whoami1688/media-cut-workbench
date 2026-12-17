@@ -1,0 +1,24 @@
+{
+  "name": "media-cut-workbench",
+  "owner": {
+    "name": "whoami1688"
+  },
+  "description": "工作台（media-cut-workbench）：人和 agent 一起做自媒体短视频的本地工作台。这个 Skill 负责安装、初始化、引导建账号和装扩展库、升级。",
+  "plugins": [
+    {
+      "name": "media-cut-workbench",
+      "source": "./",
+      "description": "工作台（media-cut-workbench）：人和 agent 一起做自媒体短视频的本地工作台。这个 Skill 负责安装、初始化、引导建账号和装扩展库、升级。",
+      "version": "0.2.1",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "keywords": [
+        "short-video",
+        "video",
+        "hyperframes",
+        "agent-skills",
+        "workbench"
+      ]
+    }
+  ]
+}
